@@ -15,7 +15,7 @@ Right now my work is focused on:
 
 ## Featured Projects
 
-### [Personal Operating Agent](https://github.com/davidlagarejo/personal-operating-agent)
+### [Personal AI Operating System — DavidSan](https://github.com/davidlagarejo/davidsan-ai-agent-for-focus-execution-and-career-positioning)
 
 Privacy-first AI agent for professional positioning, high-priority execution, and personal AI workflows.
 
@@ -23,13 +23,7 @@ Short name: `DavidSan`
 
 Built around a fine-tuned `Phi-4` workflow, dashboard-driven prioritization, and execution support.
 
-### [ZLab Operational Truth Framework](https://github.com/davidlagarejo/zlab-operational-truth-framework)
-
-Framework for Operational Truth and Industrial Decision Intelligence through Constrained Multi-Model Inference.
-
-Built to make AI claims, outputs, and recommendations more governable, more traceable, and more reliable under real-world conditions.
-
-### [Physical Outbound AI](https://github.com/davidlagarejo/physical-outbound-ai)
+### [AI-Powered Company Research and Personalized Outreach Engine](https://github.com/davidlagarejo/ai-powered-company-research-and-personalized-outreach-engine)
 
 AI-assisted physical outbound system that researches target companies, drafts value-first letters with the OpenAI API, applies a lightweight review step, generates PDFs, and sends real printed outreach.
 
